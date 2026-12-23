@@ -14,3 +14,5 @@ modules:
 
   - from-file: ./system/default-applications.yml
   - from-file: ./user/default-applications.yml
+  
+  - type: signing
