@@ -1,0 +1,15 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+type: default-flatpaks
+configurations:
+  - notify: true
+    scope: user
+    repo:
+      title: Flathub (user)
+    install:
+      - org.mozilla.firefox
+      - io.missioncenter.MissionCenter
+      - org.blender.Blender
+      - org.godotengine.GodotSharp
+      - org.keepassxc.KeePassXC
+      - net.davidotek.pupgui2

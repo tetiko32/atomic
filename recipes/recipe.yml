@@ -1,0 +1,16 @@
+
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+name: atomic-tetiko
+description: Dell Precision Tower 5810 / Intel Xeon E5-1630 / NVIDIA Quadro M4000 (nvidia-580xx)
+base-image: quay.io/fedora-ostree-desktops/kinoite
+image-version: "44"
+
+modules:
+  - from-file: ./hardware/nvidia-akmods.yml
+
+  - from-file: ./system/release.yml
+  - from-file: ./system/libvirtd.yml
+
+  - from-file: ./system/default-applications.yml
+  - from-file: ./user/default-applications.yml
