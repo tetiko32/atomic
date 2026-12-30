@@ -17,3 +17,8 @@ modules:
     system:
       enabled:
         - nix-daemon
+
+  - type: files
+    files:
+      - source: system/nix
+        destination: /nix
